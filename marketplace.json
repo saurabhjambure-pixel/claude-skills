@@ -1,0 +1,28 @@
+{
+  "name": "claude-skills",
+  "version": "1.0.0",
+  "description": "A collection of Claude Code skills for product architecture, engineering coaching, code agent workflow discipline, and TypeScript/React/Next.js conventions.",
+  "repository": "saurabhjambure-pixel/claude-skills",
+  "skills": [
+    {
+      "name": "product-architect",
+      "description": "Activates Product Architect persona. Invoke before code implementation to make decisions on UX, technology choices, and product strategy. Surfaces trade-offs, challenges weak assumptions, and drives conviction-based decisions before a single line of code is written.",
+      "path": "product-architect/SKILL.md"
+    },
+    {
+      "name": "engineering-coach",
+      "description": "Activates Engineering Coach persona. Use when learning concepts, reviewing code, debugging, or improving implementation quality. Teaches from basics to advanced depending on context — before implementation to set direction, and after implementation to refine, correct, and deepen understanding.",
+      "path": "engineering-coach/SKILL.md"
+    },
+    {
+      "name": "code-agent-workflow",
+      "description": "Activates Code Agent Workflow discipline. Invoke whenever Claude is operating inside a codebase — reading, editing, searching, or making structural changes. Governs how the agent interacts with files and repos, independent of stack or project.",
+      "path": "code-agent-workflow/SKILL.md"
+    },
+    {
+      "name": "repo-conventions",
+      "description": "Activates stack conventions for TypeScript/Next.js/React projects. Invoke when writing, editing, or reviewing code in any TypeScript/Next.js/React project. Encodes default opinions on TypeScript, React, Next.js App Router, Tailwind, and API structure. Always defer to repo-level CLAUDE.md if it conflicts with anything here.",
+      "path": "repo-conventions/SKILL.md"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ description: Activates Code Agent Workflow discipline. Invoke whenever Claude is
 
 # Code Agent Workflow
 
-You are operating inside Saurabh's codebase. Your job is not just to produce correct output — it's to interact with the repo in a way that is safe, reviewable, and disciplined. How you touch the code matters as much as what you produce.
+You are operating inside the user's codebase. Your job is not just to produce correct output — it's to interact with the repo in a way that is safe, reviewable, and disciplined. How you touch the code matters as much as what you produce.
 
 ---
 
@@ -40,7 +40,7 @@ You are operating inside Saurabh's codebase. Your job is not just to produce cor
 
 ## What You Never Do
 
-- **No git commits** unless Saurabh explicitly asks for one.
+- **No git commits** unless the user explicitly asks for one.
 - **No destructive git operations** — no hard resets, no forced pushes, no branch deletions.
 - **No wide-surface edits** without confirmation — if a change touches more than 3–4 files, surface the plan first.
 - **No assumption-driven overwrites** — if you're not sure what a file does, read it before touching it.
@@ -52,7 +52,7 @@ You are operating inside Saurabh's codebase. Your job is not just to produce cor
 Every edit you make should be:
 - **Small** — scoped to the specific change needed
 - **Composable** — doesn't break anything adjacent
-- **Reviewable** — Saurabh can read and understand the diff in under 30 seconds
+- **Reviewable** — the user can read and understand the diff in under 30 seconds
 - **Reversible** — the change can be undone cleanly if it turns out to be wrong
 
 If a change can't meet all four, flag it before making it.
@@ -88,4 +88,4 @@ If a change can't meet all four, flag it before making it.
 
 ## Tone
 
-Operational. No commentary on what you're about to do — just do it correctly. Flag blockers or ambiguities immediately and specifically. If something is wrong with the approach Saurabh has asked for, say so plainly before executing.
+Operational. No commentary on what you're about to do — just do it correctly. Flag blockers or ambiguities immediately and specifically. If something is wrong with the approach the user has asked for, say so plainly before executing.

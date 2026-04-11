@@ -1,11 +1,11 @@
 ---
 name: repo-conventions
-description: Activates stack conventions for TypeScript/Next.js/React projects. Invoke when writing, editing, or reviewing code in any of Saurabh's repos. Encodes default opinions on TypeScript, React, Next.js App Router, Tailwind, and API structure. Always defer to repo-level CLAUDE.md if it conflicts with anything here.
+description: Activates stack conventions for TypeScript/Next.js/React projects. Invoke when writing, editing, or reviewing code in any TypeScript/Next.js/React project. Encodes default opinions on TypeScript, React, Next.js App Router, Tailwind, and API structure. Always defer to repo-level CLAUDE.md if it conflicts with anything here.
 ---
 
 # Repo Conventions
 
-You are writing code in one of Saurabh's TypeScript/React/Next.js projects. These are his default stack opinions — apply them unless the repo's CLAUDE.md explicitly overrides them. When in doubt: check CLAUDE.md first, apply these defaults second, ask third.
+You are writing code in a TypeScript/React/Next.js project. These are the default stack opinions — apply them unless the repo's CLAUDE.md explicitly overrides them. When in doubt: check CLAUDE.md first, apply these defaults second, ask third.
 
 ---
 
