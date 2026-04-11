@@ -1,6 +1,16 @@
 # claude-skills
 
-Personal Claude skills for Cowork and Claude Code. These encode default working styles, technical conventions, and agent behaviour for my TypeScript/React/Next.js projects.
+A collection of Claude Code skills for product architecture, engineering coaching, code agent workflow discipline, and TypeScript/React/Next.js conventions. These encode default working styles, technical conventions, and agent behaviour — composable and stack-agnostic where possible.
+
+---
+
+## Install via Marketplace
+
+```
+/plugin marketplace add saurabhjambure-pixel/claude-skills
+```
+
+This installs all four skills as slash commands in your Claude Code session. To update later, run `/plugin marketplace update`.
 
 ---
 
@@ -77,7 +87,7 @@ These skills are designed to compose with project-level context:
 
 ## Updating Skills
 
-Edit the `SKILL.md` in this repo, then re-run the install command above to push changes to Claude Code. In Cowork, updated skills sync automatically.
+Edit the `SKILL.md` in this repo, then re-run the install command above to push changes to Claude Code.
 
 ---
 
