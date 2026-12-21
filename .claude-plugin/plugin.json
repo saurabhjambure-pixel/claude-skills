@@ -7,5 +7,6 @@
     "url": "https://github.com/saurabhjambure-pixel"
   },
   "repository": "https://github.com/saurabhjambure-pixel/claude-skills",
+  "license": "MIT",
   "keywords": ["skills", "product", "engineering", "workflow", "nextjs"]
 }
