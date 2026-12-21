@@ -1,0 +1,17 @@
+{
+  "name": "saurabh-skills",
+  "owner": {
+    "name": "Saurabh Jambure",
+    "url": "https://github.com/saurabhjambure-pixel"
+  },
+  "metadata": {
+    "description": "Claude Code skills for building products with AI: architecture, coaching, agent workflow and stack conventions."
+  },
+  "plugins": [
+    {
+      "name": "product-builder-skills",
+      "source": "./",
+      "description": "Product architect, engineering coach, code agent workflow and repo conventions skills."
+    }
+  ]
+}
