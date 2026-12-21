@@ -6,11 +6,14 @@ A collection of Claude Code skills for product architecture, engineering coachin
 
 ## Install via Marketplace
 
+In Claude Code:
+
 ```
 /plugin marketplace add saurabhjambure-pixel/claude-skills
+/plugin install product-builder-skills@saurabh-skills
 ```
 
-This installs all four skills as slash commands in your Claude Code session. To update later, run `/plugin marketplace update`.
+This installs all four skills. Plugin skills are namespaced, so invoke them as `/product-builder-skills:product-architect` and so on (Claude also picks them up automatically from their descriptions). To update later, run `/plugin marketplace update saurabh-skills`.
 
 ---
 
@@ -36,20 +39,16 @@ This installs all four skills as slash commands in your Claude Code session. To 
 
 Skills are automatically available in Cowork sessions. Invoke by name in your message or via the skill selector.
 
-### In Claude Code (terminal)
+### In Claude Code (terminal), without the marketplace
 
-Copy the skill files to `~/.claude/commands/` — each `SKILL.md` becomes a slash command:
+Copy each skill folder to `~/.claude/skills/`:
 
 ```bash
-mkdir -p ~/.claude/commands
-
-cp product-architect/SKILL.md ~/.claude/commands/product-architect.md
-cp engineering-coach/SKILL.md ~/.claude/commands/engineering-coach.md
-cp code-agent-workflow/SKILL.md ~/.claude/commands/code-agent-workflow.md
-cp repo-conventions/SKILL.md ~/.claude/commands/repo-conventions.md
+mkdir -p ~/.claude/skills
+cp -r skills/* ~/.claude/skills/
 ```
 
-Then in any Claude Code session:
+Then in any Claude Code session (manual copies use the short names; marketplace installs add the `product-builder-skills:` prefix):
 
 | Command | When to use |
 |---|---|
@@ -62,13 +61,15 @@ Commands can be stacked. For example, starting a coding session with both `/code
 
 ---
 
-## Skill Format
-
-Each skill is a markdown file with YAML frontmatter:
+## Repo Layout
 
 ```
-skill-name/
-└── SKILL.md     # frontmatter: name, description — then the full skill prompt
+.claude-plugin/
+├── marketplace.json   # marketplace catalog: lists this repo as one plugin
+└── plugin.json        # plugin manifest: name, version, author
+skills/
+└── skill-name/
+    └── SKILL.md       # frontmatter: name, description — then the full skill prompt
 ```
 
 The `description` field is used by Cowork for skill discovery and by Claude Code's `/help` output.
@@ -87,7 +88,7 @@ These skills are designed to compose with project-level context:
 
 ## Updating Skills
 
-Edit the `SKILL.md` in this repo, then re-run the install command above to push changes to Claude Code.
+Edit the `SKILL.md` under `skills/`, bump `version` in `.claude-plugin/plugin.json` (the only place it is set), push, then run `/plugin marketplace update saurabh-skills`.
 
 ---
 
