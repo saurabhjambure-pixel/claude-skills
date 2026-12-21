@@ -96,3 +96,9 @@ Edit the `SKILL.md` under `skills/`, bump `version` in `.claude-plugin/plugin.js
 
 - **`code-agent-workflow`** and **`repo-conventions`** — adapted from work by [@Hartdrawss](https://x.com/Hartdrawss). Thanks for sharing these — they form the backbone of how Claude interacts with the codebase.
 - **`product-architect`** and **`engineering-coach`** — original skills.
+
+---
+
+## License
+
+[MIT](LICENSE). The adapted skills credited above remain credited to their original author.
